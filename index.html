@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PearlSmile Dental Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── NAVIGATION ─── -->
+<nav id="navbar">
+  <a href="#" class="nav-logo" onclick="showPage('home')">Pearl<span>Smile</span></a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home'); scrollTo('#home')">Home</a></li>
+    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+    <li><a href="#" onclick="showPage('reviews')">Reviews</a></li>
+    <li><a href="#" onclick="showPage('about')">About Us</a></li>
+  </ul>
+  <button class="nav-cta" onclick="showPage('booking')">Book Appointment</button>
+</nav>
+
+<!-- ══════════════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════════════ -->
+<div id="home-page" class="page active">
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-decoration"></div>
+    <div class="hero-decoration2"></div>
+    <div class="hero-left">
+      <div class="hero-tag">Trusted Since 2004</div>
+      <h1>Your Smile,<br/>Our <em>Finest</em><br/>Craft</h1>
+      <p class="hero-desc">PearlSmile Dental Clinic brings together art and science to craft smiles that last a lifetime. From routine care to advanced cosmetic procedures.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('booking')">Book Appointment</button>
+        <button class="btn-outline" onclick="showPage('about')">Meet the Doctor</button>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num">8,400+</div><div class="stat-label">Happy Patients</div></div>
+        <div><div class="stat-num">20 Yrs</div><div class="stat-label">Experience</div></div>
+        <div><div class="stat-num">4.9★</div><div class="stat-label">Average Rating</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-image-frame">
+        <div class="hero-image-main">
+          <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="40" r="28" stroke="#C47B52" stroke-width="2"/>
+            <path d="M20 100 Q60 68 100 100" stroke="#C47B52" stroke-width="2" fill="none"/>
+            <circle cx="44" cy="38" r="6" fill="#C47B52" opacity="0.4"/>
+            <circle cx="76" cy="38" r="6" fill="#C47B52" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="hero-image-accent">
+          <div class="hero-image-accent-inner">
+            <strong>4.9</strong>
+            ⭐⭐⭐⭐⭐<br/>
+            <small>Patient Rating</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES STRIP -->
+  <div class="services-strip">
+    <div class="service-item"><div class="service-icon">🦷</div><span class="service-name">General Dentistry</span></div>
+    <div class="services-strip-divider"></div>
+    <div class="service-item"><div class="service-icon">✨</div><span class="service-name">Teeth Whitening</span></div>
+    <div class="services-strip-divider"></div>
+    <div class="service-item"><div class="service-icon">🔲</div><span class="service-name">Braces & Aligners</span></div>
+    <div class="services-strip-divider"></div>
+    <div class="service-item"><div class="service-icon">🔩</div><span class="service-name">Dental Implants</span></div>
+    <div class="services-strip-divider"></div>
+    <div class="service-item"><div class="service-icon">👑</div><span class="service-name">Crowns & Veneers</span></div>
+    <div class="services-strip-divider"></div>
+    <div class="service-item"><div class="service-icon">🩺</div><span class="service-name">Root Canal</span></div>
+  </div>
+
+  <!-- TREATMENTS -->
+  <section id="treatments">
+    <div class="treatments-header">
+      <div>
+        <div class="section-label">What We Offer</div>
+        <h2>Comprehensive <em>Dental</em><br/>Treatments</h2>
+      </div>
+      <p class="treatments-desc">Every treatment is performed with the latest technology and utmost care to ensure your comfort and confidence.</p>
+    </div>
+    <div class="treatments-grid">
+      <div class="treatment-card"><span class="treatment-emoji">✨</span><div class="treatment-name">Teeth Whitening</div><div class="treatment-desc">Professional-grade whitening that removes deep stains and brightens your smile by several shades in a single visit.</div></div>
+      <div class="treatment-card"><span class="treatment-emoji">🦷</span><div class="treatment-name">Dental Implants</div><div class="treatment-desc">Permanent, natural-looking implants that restore full functionality and aesthetics for missing teeth.</div></div>
+      <div class="treatment-card"><span class="treatment-emoji">🔲</span><div class="treatment-name">Invisible Aligners</div><div class="treatment-desc">Discreet clear aligners that straighten teeth comfortably and gradually without metal wires.</div></div>
+      <div class="treatment-card"><span class="treatment-emoji">👑</span><div class="treatment-name">Porcelain Veneers</div><div class="treatment-desc">Ultra-thin porcelain shells custom-crafted to cover imperfections and give you a flawless smile.</div></div>
+      <div class="treatment-card"><span class="treatment-emoji">🩺</span><div class="treatment-name">Root Canal Therapy</div><div class="treatment-desc">Painless, precision-guided root canal procedures that save infected teeth while eliminating discomfort.</div></div>
+      <div class="treatment-card"><span class="treatment-emoji">🧒</span><div class="treatment-name">Paediatric Dentistry</div><div class="treatment-desc">Gentle, child-friendly dental care in a warm environment to build positive dental habits early on.</div></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS (homepage preview) -->
+  <section id="reviews">
+    <div class="reviews-header">
+      <div>
+        <div class="section-label">Patient Voices</div>
+        <h2>What Our <em>Patients</em><br/>Are Saying</h2>
+      </div>
+      <div class="overall-rating">
+        <div class="rating-big">4.9</div>
+        <div>
+          <div class="rating-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <div class="rating-count">Based on 840+ reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="review-header"><span class="reviewer-name">Priya Sharma</span><span class="review-date">Feb 2025</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Absolutely transformed my smile with veneers. Dr. Mehta's attention to detail is unmatched — every shade and shape was discussed in advance. The clinic feels like a luxury spa."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card"><div class="review-header"><span class="reviewer-name">Arjun Kapoor</span><span class="review-date">Jan 2025</span></div><div class="review-stars">★★★★★</div><p class="review-text">"I was terrified of dental procedures but the team made me feel completely at ease. My root canal was painless and the follow-up care was exceptional. Highly recommend!"</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card"><div class="review-header"><span class="reviewer-name">Meera Joshi</span><span class="review-date">Dec 2024</span></div><div class="review-stars">★★★★☆</div><p class="review-text">"Brought my 8-year-old and it was a fantastic experience. The staff are incredibly patient and made it a fun visit. The child-friendly environment really helps kids relax."</p><span class="verified-badge">Verified Patient</span></div>
+    </div>
+    <div id="more-reviews" class="hidden-reviews">
+      <div class="review-card"><div class="review-header"><span class="reviewer-name">Rajesh Nair</span><span class="review-date">Nov 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Got dental implants here after being recommended by a friend. The procedure was smooth and the result looks completely natural. Worth every rupee!"</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card"><div class="review-header"><span class="reviewer-name">Sunita Verma</span><span class="review-date">Oct 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"The teeth whitening treatment gave me results I could see immediately. Dr. Mehta is incredibly skilled and the clinic uses the latest equipment."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card"><div class="review-header"><span class="reviewer-name">Vikram Malhotra</span><span class="review-date">Sep 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Been coming here for 5 years for regular check-ups. Consistent quality, warm staff and a doctor who genuinely cares about long-term oral health."</p><span class="verified-badge">Verified Patient</span></div>
+    </div>
+    <button class="show-all-btn" id="toggle-reviews-btn" onclick="toggleReviews()">Show All Reviews</button>
+  </section>
+
+  <!-- ABOUT (homepage snippet) -->
+  <section id="home-about">
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-img-main">🦷</div>
+        <div class="about-img-badge">
+          <span class="badge-num">20+</span>
+          <span class="badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-label">Our Story</div>
+        <h2>Built on <em>Trust</em>,<br/>Refined by Craft</h2>
+        <p>PearlSmile Dental Clinic was founded in 2004 by Dr. Aarav Mehta in the heart of Jaipur with a singular mission — to provide world-class dental care with a human touch.</p>
+        <p>Over two decades, we have built an institution that blends cutting-edge clinical expertise with a patient-first philosophy. Every procedure is tailored, every concern heard.</p>
+        <div class="cert-list">
+          <div class="cert-item"><div class="cert-dot"></div>BDS, MDS (Prosthodontics) — King George's Medical University</div>
+          <div class="cert-item"><div class="cert-dot"></div>Fellowship — International Congress of Oral Implantologists</div>
+          <div class="cert-item"><div class="cert-dot"></div>Certified in Invisalign & Clear Aligner Therapy</div>
+          <div class="cert-item"><div class="cert-dot"></div>ISO 9001:2015 Certified Clinic</div>
+        </div>
+        <br/>
+        <button class="btn-primary" onclick="showPage('about')">Full Story →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <a class="nav-logo">Pearl<span>Smile</span></a>
+      <p>Crafting beautiful, healthy smiles in Jaipur since 2004. Where every patient is family.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+        <li><a href="#" onclick="showPage('reviews')">Reviews</a></li>
+        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Treatments</h4>
+      <ul>
+        <li><a href="#">Teeth Whitening</a></li>
+        <li><a href="#">Dental Implants</a></li>
+        <li><a href="#">Clear Aligners</a></li>
+        <li><a href="#">Root Canal</a></li>
+        <li><a href="#">Veneers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">📍 MI Road, Jaipur 302001</a></li>
+        <li><a href="#">📞 +91 98765 43210</a></li>
+        <li><a href="#">✉ hello@pearlsmile.in</a></li>
+        <li><a href="#">🕐 Mon–Sat, 9am–7pm</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">© 2025 PearlSmile Dental Clinic. All rights reserved. Designed with ❤ in Jaipur.</div>
+
+</div><!-- end home-page -->
+
+
+<!-- ══════════════════════════════════════════════
+     GALLERY PAGE
+══════════════════════════════════════════════ -->
+<div id="gallery-page" class="page">
+  <div class="page-hero">
+    <div class="section-label" style="justify-content:center;color:rgba(255,255,255,0.5)">Visual Portfolio</div>
+    <h1>Gallery & <em style="color:var(--blush)">Achievements</em></h1>
+    <p>A glimpse into our world — our clinic, our results, our milestones</p>
+  </div>
+  <div class="gallery-section">
+    <div class="gallery-tabs">
+      <button class="gallery-tab active">All</button>
+      <button class="gallery-tab">Before & After</button>
+      <button class="gallery-tab">Clinic Interior</button>
+      <button class="gallery-tab">Equipment</button>
+      <button class="gallery-tab">Events</button>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall" style="background:linear-gradient(135deg,#E8C9B0,#C47B52)">😁<div class="gallery-overlay"><div class="gallery-overlay-title">Veneer Transformation</div><div class="gallery-overlay-tag">Before &amp; After</div></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#d4e8c9,#7CA554)">🏥<div class="gallery-overlay"><div class="gallery-overlay-title">Reception Area</div><div class="gallery-overlay-tag">Clinic Interior</div></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#c9d4e8,#5477C4)">🔬<div class="gallery-overlay"><div class="gallery-overlay-title">3D Imaging Suite</div><div class="gallery-overlay-tag">Equipment</div></div></div>
+      <div class="gallery-item wide" style="background:linear-gradient(135deg,#E8D9C9,#A4825C)">🎉<div class="gallery-overlay"><div class="gallery-overlay-title">Clinic Anniversary 2024</div><div class="gallery-overlay-tag">Events</div></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#e8c9d4,#C45477)">✨<div class="gallery-overlay"><div class="gallery-overlay-title">Whitening Results</div><div class="gallery-overlay-tag">Before &amp; After</div></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#d4c9e8,#7754C4)">💺<div class="gallery-overlay"><div class="gallery-overlay-title">Treatment Suite</div><div class="gallery-overlay-tag">Clinic Interior</div></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#c9e8d4,#54C477)">🦷<div class="gallery-overlay"><div class="gallery-overlay-title">Implant Case Study</div><div class="gallery-overlay-tag">Before &amp; After</div></div></div>
+      <div class="gallery-item" style="background:linear-gradient(135deg,#e8e4c9,#C4B854)">🏆<div class="gallery-overlay"><div class="gallery-overlay-title">Award Ceremony</div><div class="gallery-overlay-tag">Events</div></div></div>
+    </div>
+  </div>
+  <div class="achievement-section">
+    <div class="section-label">Milestones</div>
+    <h2>Our <em>Achievements</em></h2>
+    <br/>
+    <div class="achievements-grid">
+      <div class="achievement-card"><div class="achievement-icon">🏆</div><div><div class="achievement-year">2024</div><div class="achievement-title">Best Dental Clinic — Rajasthan</div><div class="achievement-body">Awarded by the Dental Council of Rajasthan for outstanding patient care and clinical excellence.</div></div></div>
+      <div class="achievement-card"><div class="achievement-icon">🎓</div><div><div class="achievement-year">2022</div><div class="achievement-title">ICOI Fellowship</div><div class="achievement-body">Dr. Mehta received Fellowship of the International Congress of Oral Implantologists, Geneva.</div></div></div>
+      <div class="achievement-card"><div class="achievement-icon">🌟</div><div><div class="achievement-year">2021</div><div class="achievement-title">ISO 9001:2015 Certification</div><div class="achievement-body">PearlSmile became one of the first 50 dental clinics in Rajasthan to achieve ISO certification.</div></div></div>
+      <div class="achievement-card"><div class="achievement-icon">📰</div><div><div class="achievement-year">2019</div><div class="achievement-title">Featured in Dental Tribune India</div><div class="achievement-body">Cover story on innovative implant techniques developed and practised at PearlSmile.</div></div></div>
+      <div class="achievement-card"><div class="achievement-icon">👥</div><div><div class="achievement-year">2018</div><div class="achievement-title">5,000 Smiles Milestone</div><div class="achievement-body">Celebrated treating over 5,000 patients — a landmark event with community outreach.</div></div></div>
+      <div class="achievement-card"><div class="achievement-icon">🔬</div><div><div class="achievement-year">2015</div><div class="achievement-title">Digital X-Ray & CBCT Installation</div><div class="achievement-body">Upgraded to full digital diagnostics, reducing radiation by 80% compared to conventional methods.</div></div></div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-brand"><a class="nav-logo" onclick="showPage('home')">Pearl<span>Smile</span></a><p>Crafting beautiful, healthy smiles since 2004.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><ul><li><a href="#" onclick="showPage('home')">Home</a></li><li><a href="#" onclick="showPage('gallery')">Gallery</a></li><li><a href="#" onclick="showPage('reviews')">Reviews</a></li><li><a href="#" onclick="showPage('about')">About Us</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a>📍 MI Road, Jaipur</a></li><li><a>📞 +91 98765 43210</a></li><li><a>✉ hello@pearlsmile.in</a></li></ul></div>
+    <div class="footer-col"><h4>Hours</h4><ul><li><a>Mon–Sat: 9am–7pm</a></li><li><a>Sunday: Emergency Only</a></li></ul></div>
+  </footer>
+  <div class="footer-bottom">© 2025 PearlSmile Dental Clinic. All rights reserved.</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════
+     REVIEWS PAGE
+══════════════════════════════════════════════ -->
+<div id="reviews-page" class="page">
+  <div class="page-hero">
+    <div class="section-label" style="justify-content:center;color:rgba(255,255,255,0.5)">Patient Testimonials</div>
+    <h1>Reviews & <em style="color:var(--blush)">Ratings</em></h1>
+    <p>Honest experiences from verified patients — unfiltered and real</p>
+  </div>
+  <div class="reviews-page-content">
+    <div class="rating-breakdown">
+      <div style="text-align:center;flex-shrink:0">
+        <div class="rating-big">4.9</div>
+        <div class="rating-stars" style="justify-content:center">★★★★★</div>
+        <div style="font-size:0.8rem;color:var(--muted);margin-top:4px">840+ reviews</div>
+      </div>
+      <div class="rating-bars">
+        <div class="rating-bar-row"><span class="rating-bar-label">5 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:82%"></div></div><span class="rating-bar-count">688</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">4 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:13%"></div></div><span class="rating-bar-count">109</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">3 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:3%"></div></div><span class="rating-bar-count">25</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">2 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1%"></div></div><span class="rating-bar-count">12</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">1 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1%"></div></div><span class="rating-bar-count">6</span></div>
+      </div>
+    </div>
+    <div class="all-reviews-grid">
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Priya Sharma</span><span class="review-date">Feb 2025</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Absolutely transformed my smile with veneers. Dr. Mehta's attention to detail is unmatched. The clinic feels like a luxury experience."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Arjun Kapoor</span><span class="review-date">Jan 2025</span></div><div class="review-stars">★★★★★</div><p class="review-text">"I was terrified of dental procedures but the team made me feel completely at ease. Painless root canal and exceptional follow-up care."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Meera Joshi</span><span class="review-date">Dec 2024</span></div><div class="review-stars">★★★★☆</div><p class="review-text">"Brought my 8-year-old and it was a fantastic experience. Staff are patient and made it fun. Brilliant child-friendly environment."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Rajesh Nair</span><span class="review-date">Nov 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Dental implants here after a friend's recommendation. Procedure was smooth and the result looks completely natural."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Sunita Verma</span><span class="review-date">Oct 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Teeth whitening gave me results I could see immediately. Uses the latest equipment and is extremely gentle."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Vikram Malhotra</span><span class="review-date">Sep 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Been coming for 5 years for regular check-ups. Consistent quality, warm staff and a doctor who truly cares."</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Kavita Rao</span><span class="review-date">Aug 2024</span></div><div class="review-stars">★★★★★</div><p class="review-text">"Had Invisalign treatment here. Dr. Mehta monitored every step. My teeth are perfectly aligned now — life-changing!"</p><span class="verified-badge">Verified Patient</span></div>
+      <div class="review-card-full"><div class="review-header"><span class="reviewer-name">Suresh Patel</span><span class="review-date">Jul 2024</span></div><div class="review-stars">★★★★☆</div><p class="review-text">"Very professional setup. Digital X-rays, modern equipment and a doctor who explains everything clearly before starting."</p><span class="verified-badge">Verified Patient</span></div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-brand"><a class="nav-logo" onclick="showPage('home')">Pearl<span>Smile</span></a><p>Crafting beautiful, healthy smiles since 2004.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><ul><li><a href="#" onclick="showPage('home')">Home</a></li><li><a href="#" onclick="showPage('gallery')">Gallery</a></li><li><a href="#" onclick="showPage('reviews')">Reviews</a></li><li><a href="#" onclick="showPage('about')">About Us</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a>📍 MI Road, Jaipur</a></li><li><a>📞 +91 98765 43210</a></li></ul></div>
+    <div class="footer-col"><h4>Hours</h4><ul><li><a>Mon–Sat: 9am–7pm</a></li></ul></div>
+  </footer>
+  <div class="footer-bottom">© 2025 PearlSmile Dental Clinic. All rights reserved.</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════
+     ABOUT PAGE
+══════════════════════════════════════════════ -->
+<div id="about-page" class="page">
+  <div class="page-hero">
+    <div class="section-label" style="justify-content:center;color:rgba(255,255,255,0.5)">Our Foundation</div>
+    <h1>About <em style="color:var(--blush)">PearlSmile</em></h1>
+    <p>Two decades of trust, compassion and clinical mastery</p>
+  </div>
+  <div class="about-page-content">
+    <div class="doctor-profile">
+      <div class="doctor-img">👨‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Aarav Mehta</h3>
+        <div class="doctor-title">BDS, MDS — Lead Prosthodontist & Implantologist</div>
+        <p class="doctor-bio">With over 20 years of specialised practice, Dr. Aarav Mehta is one of Jaipur's most respected dental surgeons. He completed his BDS from Jaipur Dental College and pursued his MDS in Prosthodontics from King George's Medical University, Lucknow — graduating with distinction.<br/><br/>He has trained extensively in implantology at institutions in Germany and South Korea, and regularly attends international conferences to stay at the frontier of dental science. His patient-first philosophy has earned him a deeply loyal patient community.</p>
+        <div class="qualifications">
+          <div class="qual-item"><div class="qual-icon">🎓</div><div><div class="qual-name">BDS — Jaipur Dental College, 2003</div><div class="qual-detail">Rajasthan University of Health Sciences</div></div></div>
+          <div class="qual-item"><div class="qual-icon">🎓</div><div><div class="qual-name">MDS (Prosthodontics) — KGMU, 2006</div><div class="qual-detail">Graduated with Gold Medal distinction</div></div></div>
+          <div class="qual-item"><div class="qual-icon">🏅</div><div><div class="qual-name">FICOI Fellowship — 2022</div><div class="qual-detail">International Congress of Oral Implantologists, Geneva</div></div></div>
+          <div class="qual-item"><div class="qual-icon">📜</div><div><div class="qual-name">Invisalign Certified Provider — 2018</div><div class="qual-detail">Align Technology Certification Programme</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clinic-history">
+      <div class="section-label">Our Journey</div>
+      <h2>The PearlSmile <em>Story</em></h2>
+      <br/>
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-year">2004</div><div class="timeline-event">Clinic Founded</div><div class="timeline-detail">Dr. Mehta opened PearlSmile at MI Road, Jaipur with 2 staff members and a vision to bring ethical, quality dentistry to the city.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2008</div><div class="timeline-event">First Expansion</div><div class="timeline-detail">Added Orthodontics and Paediatric departments. Staff grew to 12 and the clinic moved to its current larger premises.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2012</div><div class="timeline-event">Digital Radiology Upgrade</div><div class="timeline-detail">Adopted RVG digital X-ray systems, reducing patient radiation exposure significantly and improving diagnostic accuracy.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2015</div><div class="timeline-event">CBCT Scanner Installed</div><div class="timeline-detail">One of the first private dental clinics in Rajasthan to operate a Cone Beam CT scanner for 3D dental imaging.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2021</div><div class="timeline-event">ISO 9001:2015 Certification</div><div class="timeline-detail">Certified for quality management systems — a testament to our consistent clinical and service standards.</div></div>
+        <div class="timeline-item"><div class="timeline-year">2024</div><div class="timeline-event">8,400+ Patients & Counting</div><div class="timeline-detail">Celebrated two decades of service, having transformed over eight thousand smiles across Rajasthan and beyond.</div></div>
+      </div>
+    </div>
+
+    <div class="section-label">Certifications</div>
+    <h2>Our <em>Credentials</em></h2>
+    <br/><br/>
+    <div class="certifications-grid">
+      <div class="cert-card"><div class="cert-icon-big">🏅</div><div class="cert-card-name">ISO 9001:2015</div><div class="cert-card-org">Quality Management Certified</div></div>
+      <div class="cert-card"><div class="cert-icon-big">🦷</div><div class="cert-card-name">Dental Council of India</div><div class="cert-card-org">Registered & Licensed</div></div>
+      <div class="cert-card"><div class="cert-icon-big">🌍</div><div class="cert-card-name">ICOI Fellow</div><div class="cert-card-org">International Implantology</div></div>
+      <div class="cert-card"><div class="cert-icon-big">🔲</div><div class="cert-card-name">Invisalign Provider</div><div class="cert-card-org">Align Technology Certified</div></div>
+      <div class="cert-card"><div class="cert-icon-big">🧪</div><div class="cert-card-name">Infection Control</div><div class="cert-card-org">CDC & ADA Standard Compliant</div></div>
+      <div class="cert-card"><div class="cert-icon-big">🏆</div><div class="cert-card-name">Best Dental Clinic 2024</div><div class="cert-card-org">Dental Council of Rajasthan</div></div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-brand"><a class="nav-logo" onclick="showPage('home')">Pearl<span>Smile</span></a><p>Crafting beautiful, healthy smiles since 2004.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><ul><li><a href="#" onclick="showPage('home')">Home</a></li><li><a href="#" onclick="showPage('gallery')">Gallery</a></li><li><a href="#" onclick="showPage('reviews')">Reviews</a></li><li><a href="#" onclick="showPage('about')">About Us</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a>📍 MI Road, Jaipur</a></li><li><a>📞 +91 98765 43210</a></li></ul></div>
+    <div class="footer-col"><h4>Hours</h4><ul><li><a>Mon–Sat: 9am–7pm</a></li></ul></div>
+  </footer>
+  <div class="footer-bottom">© 2025 PearlSmile Dental Clinic. All rights reserved.</div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════
+     BOOKING PAGE
+══════════════════════════════════════════════ -->
+<div id="booking-page" class="page">
+  <div class="booking-container">
+    <div class="booking-header">
+      <div class="section-label" style="justify-content:center">Easy Booking</div>
+      <h1>Book Your <em style="color:var(--rust);font-style:italic">Appointment</em></h1>
+      <p>Fill in the details below and we'll confirm your slot within 2 hours</p>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-step active" id="step-indicator-1"><div class="step-circle">1</div><div class="step-label">Personal</div></div>
+      <div class="progress-step" id="step-indicator-2"><div class="step-circle">2</div><div class="step-label">Treatment</div></div>
+      <div class="progress-step" id="step-indicator-3"><div class="step-circle">3</div><div class="step-label">Schedule</div></div>
+      <div class="progress-step" id="step-indicator-4"><div class="step-circle">4</div><div class="step-label">Confirm</div></div>
+    </div>
+
+    <div class="booking-form">
+      <!-- STEP 1: Personal Details -->
+      <div class="form-step active" id="step-1">
+        <div class="form-step-title">Personal Information</div>
+        <div class="form-step-desc">Please provide your basic details so we can prepare for your visit.</div>
+        <div class="form-row">
+          <div class="form-group"><label>First Name *</label><input type="text" id="fname" placeholder="e.g. Priya" /></div>
+          <div class="form-group"><label>Last Name *</label><input type="text" id="lname" placeholder="e.g. Sharma" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Date of Birth *</label><input type="date" id="dob" /></div>
+          <div class="form-group"><label>Gender *</label><select id="gender"><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option><option>Prefer not to say</option></select></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Mobile Number *</label><input type="tel" id="phone" placeholder="+91 98765 43210" /></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="email" placeholder="you@example.com" /></div>
+        </div>
+        <div class="form-group"><label>Residential Address</label><input type="text" id="address" placeholder="House / Flat No., Street, Area" /></div>
+        <div class="form-row">
+          <div class="form-group"><label>City</label><input type="text" id="city" placeholder="Jaipur" /></div>
+          <div class="form-group"><label>Pincode</label><input type="text" id="pin" placeholder="302001" /></div>
+        </div>
+        <div class="form-group"><label>Are you a returning patient?</label><select id="returning"><option value="">Select one</option><option>Yes — I've visited before</option><option>No — This is my first visit</option></select></div>
+        <div class="form-actions"><div></div><button class="btn-next" onclick="nextStep(1)">Next: Treatment →</button></div>
+      </div>
+
+      <!-- STEP 2: Treatment -->
+      <div class="form-step" id="step-2">
+        <div class="form-step-title">Select Treatment</div>
+        <div class="form-step-desc">Which treatment are you looking for? Select all that apply.</div>
+        <div class="form-group">
+          <label>Treatment Type *</label>
+          <div class="treatment-options">
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">🦷</span><div class="treatment-opt-name">General Checkup</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">✨</span><div class="treatment-opt-name">Teeth Whitening</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">🔲</span><div class="treatment-opt-name">Aligners / Braces</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">🔩</span><div class="treatment-opt-name">Dental Implants</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">👑</span><div class="treatment-opt-name">Veneers / Crowns</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">🩺</span><div class="treatment-opt-name">Root Canal</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">🧒</span><div class="treatment-opt-name">Paediatric</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">🆘</span><div class="treatment-opt-name">Emergency</div></div>
+            <div class="treatment-opt" onclick="toggleTreatment(this)"><span class="treatment-opt-icon">❓</span><div class="treatment-opt-name">Not Sure</div></div>
+          </div>
+        </div>
+        <div class="form-group" style="margin-top:1.5rem"><label>Chief Complaint / Description</label><textarea id="complaint" placeholder="Briefly describe your dental concern, any pain, sensitivity, or cosmetic concern..."></textarea></div>
+        <div class="form-group"><label>Medical Allergies or Conditions</label><input type="text" id="medical" placeholder="e.g. Penicillin allergy, Diabetes, Blood pressure" /></div>
+        <div class="form-actions"><button class="btn-back" onclick="prevStep(2)">← Back</button><button class="btn-next" onclick="nextStep(2)">Next: Schedule →</button></div>
+      </div>
+
+      <!-- STEP 3: Schedule -->
+      <div class="form-step" id="step-3">
+        <div class="form-step-title">Choose Your Slot</div>
+        <div class="form-step-desc">Select your preferred date and time. Available slots are shown in real-time.</div>
+        <div class="form-row">
+          <div class="form-group"><label>Preferred Date *</label><input type="date" id="apptDate" onchange="updateSlots()" /></div>
+          <div class="form-group"><label>Visit Mode *</label><select id="visitMode"><option value="">Select mode</option><option>In-clinic Visit</option><option>Video Consultation</option></select></div>
+        </div>
+        <div class="form-group">
+          <label>Available Time Slots *</label>
+          <div class="slot-grid" id="slot-grid">
+            <div class="slot-btn unavailable">9:00 AM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">9:30 AM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">10:00 AM</div>
+            <div class="slot-btn unavailable">10:30 AM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">11:00 AM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">11:30 AM</div>
+            <div class="slot-btn unavailable">12:00 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">12:30 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">2:00 PM</div>
+            <div class="slot-btn unavailable">2:30 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">3:00 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">3:30 PM</div>
+            <div class="slot-btn unavailable">4:00 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">4:30 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">5:00 PM</div>
+            <div class="slot-btn" onclick="selectSlot(this)">5:30 PM</div>
+          </div>
+          <div style="font-size:0.75rem;color:var(--muted);margin-top:0.6rem">⬛ Greyed slots are already booked</div>
+        </div>
+        <div class="form-group"><label>Special Requests or Instructions</label><textarea id="special" placeholder="e.g. Prefer a female assistant, need wheelchair access, morning preference..."></textarea></div>
+        <div class="form-actions"><button class="btn-back" onclick="prevStep(3)">← Back</button><button class="btn-next" onclick="nextStep(3)">Next: Confirm →</button></div>
+      </div>
+
+      <!-- STEP 4: Confirm -->
+      <div class="form-step" id="step-4">
+        <div class="form-step-title">Confirm Appointment</div>
+        <div class="form-step-desc">Review your details before submitting.</div>
+        <div class="booking-summary" id="booking-summary">
+          <div class="summary-row"><span class="summary-label">Patient Name</span><span class="summary-value" id="sum-name">—</span></div>
+          <div class="summary-row"><span class="summary-label">Mobile</span><span class="summary-value" id="sum-phone">—</span></div>
+          <div class="summary-row"><span class="summary-label">Treatment</span><span class="summary-value" id="sum-treatment">—</span></div>
+          <div class="summary-row"><span class="summary-label">Date</span><span class="summary-value" id="sum-date">—</span></div>
+          <div class="summary-row"><span class="summary-label">Time Slot</span><span class="summary-value" id="sum-slot">—</span></div>
+          <div class="summary-row"><span class="summary-label">Visit Mode</span><span class="summary-value" id="sum-mode">—</span></div>
+        </div>
+        <div class="form-group"><label><input type="checkbox" id="consent" style="width:auto;display:inline;margin-right:6px"/> I consent to being contacted by PearlSmile Dental Clinic for appointment confirmation and follow-ups.</label></div>
+        <div class="form-group"><label><input type="checkbox" id="terms" style="width:auto;display:inline;margin-right:6px"/> I agree to the clinic's appointment and cancellation policy.</label></div>
+        <div class="form-actions"><button class="btn-back" onclick="prevStep(4)">← Back</button><button class="btn-next" onclick="submitBooking()">Confirm Booking ✓</button></div>
+      </div>
+
+      <!-- SUCCESS -->
+      <div class="form-step" id="step-success">
+        <div class="success-screen">
+          <div class="success-icon">🎉</div>
+          <h2>Appointment Booked!</h2>
+          <p>Thank you! Your appointment request has been received. Our team will confirm your slot via SMS and email within 2 hours.<br/><br/>Your appointment reference number:</p>
+          <div class="appt-id" id="appt-id">PS-2025-XXXX</div>
+          <br/><br/>
+          <button class="btn-primary" onclick="showPage('home')">← Back to Home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════════ -->
+    <script src="app.js"></script>
+</body>
+</html>
